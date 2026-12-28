@@ -17,18 +17,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Draw the stats card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python3 scripts/stats_card.py dist/stats.svg
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg?color_snake=#E8A0AE&color_dots=#f3eef6,#e9dff7,#d6c8f0,#b8a4da,#9c86c9
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#F3C6CC&color_dots=#161b22,#3b2f4f,#5b4775,#8e76b8,#c9b8e8
-
-      - name: Draw the stats card
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_USER: ${{ github.repository_owner }}
-        run: python3 scripts/stats_card.py dist/stats.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
