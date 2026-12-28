@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="66" viewBox="0 0 840 66" role="img" aria-label="Earlier work"><style>
+  text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .serif { font-family: Georgia, 'Times New Roman', serif; }
+  .rise { animation: rise 1s ease-out both; }
+  .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+  .breathe { transform-box: fill-box; transform-origin: center; animation: breathe 3s ease-in-out infinite; }
+  .sway { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 6s ease-in-out infinite; }
+  .draw { stroke-dasharray: 1200; animation: draw 2.4s ease-out both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes twinkle { 0%,100% { opacity: .3; } 50% { opacity: 1; } }
+  @keyframes breathe { 0%,100% { transform: scale(1); opacity: .9; } 50% { transform: scale(1.5); opacity: .35; } }
+  @keyframes sway { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+  @keyframes draw { from { stroke-dashoffset: 1200; } to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style><g transform="translate(22 48) scale(0.8)"><g class="sway" style="animation-delay:1.4s"><path d="M0 0 Q 2 -14 0 -32" stroke="#B8A4DA" stroke-width="1.6" fill="none"/><ellipse cx="0" cy="-30" rx="3.2" ry="5" fill="#9C86C9" transform="rotate(0 0 -30)"/><ellipse cx="-5" cy="-22" rx="3.2" ry="5" fill="#B8A4DA" transform="rotate(-30 -5 -22)"/><ellipse cx="5" cy="-22" rx="3.2" ry="5" fill="#B8A4DA" transform="rotate(30 5 -22)"/><ellipse cx="-6" cy="-13" rx="3.2" ry="5" fill="#C9B8E8" transform="rotate(-35 -6 -13)"/><ellipse cx="6" cy="-13" rx="3.2" ry="5" fill="#C9B8E8" transform="rotate(35 6 -13)"/></g></g><text class="serif rise" x="44" y="40" font-size="30" fill="#4B3A5A">Earlier work</text><path class="draw" d="M44 56 H 247" stroke="#9C86C9" stroke-width="2" stroke-linecap="round"/><circle class="twinkle" cx="261" cy="56" r="3" fill="#9C86C9"/></svg>
