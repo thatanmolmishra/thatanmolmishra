@@ -264,7 +264,7 @@ def link_pill(label: str, glyph: str, accent: int) -> str:
 
 PROJECTS = [
     ("mini-data-warehouse", "Mini Data Warehouse", "Messy CSVs to a tested star schema, loaded incrementally", "Data engineering", "Python \u00b7 SQLite \u00b7 pandas \u00b7 pytest", "live"),
-    ("churn", "Customer Churn Prediction", "Predicts who will leave and explains why", "Machine learning", "Python \u00b7 scikit-learn \u00b7 pandas", "coming soon"),
+    ("churn", "Customer Churn Prediction", "Predicts who will leave and explains why", "Machine learning", "Python \u00b7 scikit-learn \u00b7 pandas", "live"),
     ("research-agent", "AI Research Assistant Agent", "Plans searches, reads sources, writes a cited brief", "AI agents", "Python \u00b7 guardrails \u00b7 citation checks", "coming soon"),
     ("task-api", "Task Manager REST API", "Secure API with login, search, sorting and paging", "Backend", "FastAPI \u00b7 SQLite \u00b7 Docker \u00b7 pytest", "coming soon"),
     ("sales-dashboard", "Interactive Sales Dashboard", "Filter, compare KPIs and drill down to cities", "Dashboards", "Plotly Dash \u00b7 pandas", "coming soon"),

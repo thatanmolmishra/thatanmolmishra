@@ -25,7 +25,7 @@
 <p align="center"><img src="assets/sections/projects.svg" alt="Projects across the stack" width="100%"/></p>
 
 <p align="center"><a href="https://github.com/thatanmolmishra/mini-data-warehouse-etl-star-schema-data-tests"><img src="assets/projects/mini-data-warehouse.svg" alt="Mini Data Warehouse: messy CSVs to a tested star schema. Data engineering. Live." width="100%"/></a></p>
-<p align="center"><img src="assets/projects/churn.svg" alt="Customer Churn Prediction: predicts who will leave and explains why. Machine learning. Coming soon." width="100%"/></p>
+<p align="center"><a href="https://github.com/thatanmolmishra/customer-churn-prediction-with-explainability"><img src="assets/projects/churn.svg" alt="Customer Churn Prediction: predicts who will leave and explains why. Machine learning. Live." width="100%"/></a></p>
 <p align="center"><img src="assets/projects/research-agent.svg" alt="AI Research Assistant Agent: plans searches, reads sources, writes a cited brief. Coming soon." width="100%"/></p>
 <p align="center"><img src="assets/projects/task-api.svg" alt="Task Manager REST API: secure API with login, search, sorting and paging. Coming soon." width="100%"/></p>
 <p align="center"><img src="assets/projects/sales-dashboard.svg" alt="Interactive Sales Dashboard: filter, compare KPIs and drill down to cities. Coming soon." width="100%"/></p>
