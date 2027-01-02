@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="GitHub stats for thatanmolmishra">
+<style>
+  text { font-family: Helvetica, Arial, sans-serif; }
+  .title { font-family: Georgia, 'Times New Roman', serif; font-size: 22px; fill: #4B3A5A; }
+  .num { font-size: 22px; font-weight: 700; fill: #9C86C9; }
+  .lbl { font-size: 15px; fill: #6E5C7E; }
+  .pct { font-size: 13px; fill: #A58FC9; }
+  .small { font-size: 11px; fill: #A58FC9; }
+  .fade { animation: fade 0.9s ease-out both; }
+  .grow { transform-box: fill-box; transform-origin: left; animation: grow 1.2s ease-out both; }
+  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+</style>
+<rect x="0.75" y="0.75" width="838.5" height="248.5" rx="22" fill="#FDF8F3" stroke="#EADDE6" stroke-width="1.5"/>
+<text x="40" y="50" class="title">My GitHub, in numbers</text>
+<text x="470" y="50" class="title">Languages I use most</text>
+<g class="fade" style="animation-delay:0.00s"><text x="40" y="92" class="num">189</text><text x="122" y="92" class="lbl">contributions in the last year</text></g><g class="fade" style="animation-delay:0.15s"><text x="40" y="126" class="num">6</text><text x="122" y="126" class="lbl">day current streak</text></g><g class="fade" style="animation-delay:0.30s"><text x="40" y="160" class="num">6</text><text x="122" y="160" class="lbl">day longest streak</text></g><g class="fade" style="animation-delay:0.45s"><text x="40" y="194" class="num">6</text><text x="122" y="194" class="lbl">public projects</text></g>
+<text x="470" y="86" class="lbl">Python</text><text x="800" y="86" class="pct" text-anchor="end">55%</text><rect x="470" y="93" width="330" height="7" rx="3.5" fill="#F1EAF5"/><rect class="grow" style="animation-delay:0.20s" x="470" y="93" width="181.5" height="7" rx="3.5" fill="#B8A4DA"/><text x="470" y="116" class="lbl">JavaScript</text><text x="800" y="116" class="pct" text-anchor="end">22%</text><rect x="470" y="123" width="330" height="7" rx="3.5" fill="#F1EAF5"/><rect class="grow" style="animation-delay:0.32s" x="470" y="123" width="72.0" height="7" rx="3.5" fill="#E8A0AE"/><text x="470" y="146" class="lbl">CSS</text><text x="800" y="146" class="pct" text-anchor="end">17%</text><rect x="470" y="153" width="330" height="7" rx="3.5" fill="#F1EAF5"/><rect class="grow" style="animation-delay:0.44s" x="470" y="153" width="57.0" height="7" rx="3.5" fill="#C9B8E8"/><text x="470" y="176" class="lbl">HTML</text><text x="800" y="176" class="pct" text-anchor="end">5%</text><rect x="470" y="183" width="330" height="7" rx="3.5" fill="#F1EAF5"/><rect class="grow" style="animation-delay:0.56s" x="470" y="183" width="15.9" height="7" rx="3.5" fill="#F3C6CC"/><text x="470" y="206" class="lbl">Shell</text><text x="800" y="206" class="pct" text-anchor="end">1%</text><rect x="470" y="213" width="330" height="7" rx="3.5" fill="#F1EAF5"/><rect class="grow" style="animation-delay:0.68s" x="470" y="213" width="4.0" height="7" rx="3.5" fill="#9C86C9"/>
+<text x="800" y="232" class="small" text-anchor="end">updated 02 Jan 2027</text>
+</svg>
